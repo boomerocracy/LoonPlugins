@@ -1,0 +1,8 @@
+#!author=Custom
+#!homepage=https://book.washai.net
+
+[MITM]
+hostname = book.washai.net
+
+[Script]
+http-request ^https:\/\/book\.washai\.net\/book\/queryReadPage script-path=washai_token.js, requires-body=false, tag=书海阁Token同步
