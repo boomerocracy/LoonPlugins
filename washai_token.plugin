@@ -5,4 +5,4 @@
 hostname = book.washai.net
 
 [Script]
-http-request ^https:\/\/book\.washai\.net\/book\/queryReadPage script-path=washai_token.js, requires-body=false, tag=书海阁Token同步
+http-request ^https:\/\/book\.washai\.net\/book\/queryReadPage script-path=https://raw.githubusercontent.com/boomerocracy/LoonPlugins/refs/heads/main/washai_token.js, requires-body=false, tag=书海阁Token同步
